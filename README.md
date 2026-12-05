@@ -15,6 +15,16 @@ next level. There is no final level.
 
 **▶ Play it live: [avdh512.github.io/tulip-typer](https://avdh512.github.io/tulip-typer/)** · **Mirror: [tulip-typer.surge.sh](https://tulip-typer.surge.sh)**
 
+> **Inspired by [Type Garden](https://type-garden.vercel.app/) by Akshat Agarwal** —
+> a beautiful interactive garden you type into life. Go play the original and show it some love. 🌱
+>
+> Tulip Typer is an independent reimagining: a typing *game* with levels, its own
+> art (tulips, daisies, bells, bugs), palettes, flow controls and stats.
+
+## 🎬 Watch it grow
+
+![Tulip Typer gameplay](assets/demo.gif)
+
 ---
 
 ## ✨ Features
@@ -115,6 +125,12 @@ npx surge . tulip-typer.surge.sh
 ## 📄 License
 
 [MIT](LICENSE) © 2026 Avdh512
+
+## 🔒 Security
+
+No secrets, tokens or credentials are stored in this repository — the game is a
+static HTML file with zero dependencies. If you spot a vulnerability, please see
+[SECURITY.md](SECURITY.md).
 
 ## 🙏 Credits
 

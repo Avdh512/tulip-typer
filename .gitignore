@@ -1,0 +1,27 @@
+# secrets / local config
+.env
+.env.*
+*.local
+*.pem
+*.key
+
+# dependencies
+node_modules/
+package-lock.json
+
+# logs / temp
+*.log
+npm-debug.log*
+.tmp/
+tmp/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# build output
+dist/
+build/
