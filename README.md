@@ -118,12 +118,7 @@ mirrored at **[tulip-typer.surge.sh](https://tulip-typer.surge.sh)** (Surge).
 npx surge . tulip-typer.surge.sh
 ```
 
-## 🔒 Security
 
-No secrets, tokens or personal data live in this repository — it is a static file with zero
-dependencies. Vulnerabilities can be reported privately via
-[GitHub Security Advisories](https://github.com/Avdh512/tulip-typer/security/advisories/new);
-details in [SECURITY.md](SECURITY.md).
 
 ## ♾ How the infinite levels work
 
