@@ -11,8 +11,9 @@ next level. There is no final level.
 ![vanilla JS](https://img.shields.io/badge/vanilla-JS-f7df1e)
 ![single file](https://img.shields.io/badge/single--file-HTML-blue)
 ![live](https://img.shields.io/badge/live-play%20now-ff5c8a)
+![surge](https://img.shields.io/badge/surge-mirror-8a5cf6)
 
-**▶ Play it live: [avdh512.github.io/tulip-typer](https://avdh512.github.io/tulip-typer/)**
+**▶ Play it live: [avdh512.github.io/tulip-typer](https://avdh512.github.io/tulip-typer/)** · **Mirror: [tulip-typer.surge.sh](https://tulip-typer.surge.sh)**
 
 ---
 
@@ -88,6 +89,7 @@ Then visit `http://localhost:8000`.
 ## 🌍 Deploy
 
 Live at **[avdh512.github.io/tulip-typer](https://avdh512.github.io/tulip-typer/)** — served from `main` with GitHub Pages.
+Surge mirror: **[tulip-typer.surge.sh](https://tulip-typer.surge.sh)**.
 
 Any other static host works too, since it is a single file:
 
