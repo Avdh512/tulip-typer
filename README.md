@@ -45,14 +45,6 @@ Hit <kbd>space</kbd>, the screen clears, and the next level begins. There is no 
 
 ---
 
-> **Inspired by [Type Garden](https://type-garden.vercel.app/) by Akshat Agarwal** — a beautiful
-> interactive garden you type into life. Go play the original and show it some love. 🌱
->
-> Tulip Typer is an independent reimagining: a typing **game** with levels, its own art
-> (tulips, daisies, bells, bugs), palettes, flow controls and stats.
-
----
-
 ## 🧭 At a glance
 
 | | |
@@ -102,6 +94,18 @@ Every level builds its sentence from a word pool, and it grows longer as you cli
 | 🌷 **Three flower species**<br><sub>tulips, daisies, bells — two per run</sub> | ♾ **Infinite levels**<br><sub>sentences grow every level</sub> | 🐛 **A whole bug squad**<br><sub>ladybug · bee · snail · dragonfly · firefly · caterpillar</sub> |
 | 🦋 **Metamorphosis**<br><sub>caterpillars spin cocoons and hatch into butterflies</sub> | 💡 **Flow controls**<br><sub>breathe · still · gust · dance</sub> | 🎨 **12 palettes**<br><sub>vertical rail · Sunlit is the default</sub> |
 | 📊 **Typing stats**<br><sub>WPM · accuracy · consistency · personal best</sub> | 🖼 **Export your garden**<br><sub>PNG (stats stamped) or SVG</sub> | ⚡ **Zero dependencies**<br><sub>one HTML file, no build step</sub> |
+
+---
+
+> ### 🌱 Standing on the shoulders of a garden
+>
+> **Inspired by [Type Garden](https://type-garden.vercel.app/) by Akshat Agarwal** — a beautiful
+> interactive garden you type into life. Go play the original and show it some love.
+>
+> Tulip Typer is an independent reimagining: a typing **game** with levels, its own art
+> (tulips, daisies, bells, bugs), palettes, flow controls and stats.
+
+---
 
 ## 🎮 Controls
 
