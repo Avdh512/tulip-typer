@@ -1,140 +1,143 @@
-﻿# 🌷 Tulip Typer
+﻿<div align="center">
 
-**A typing game that grows a garden.** Type the sentence, watch vines and flowers
-bloom around your words — then hit `space` to clear the screen and climb to the
-next level. There is no final level.
+<img src="assets/hero.png" width="640" alt="Tulip Typer — a garden of flowers grown from a sentence">
 
-![Tulip Typer](assets/hero.png)
+<h1>🌷 Tulip Typer</h1>
 
-![license](https://img.shields.io/badge/license-MIT-2ea44f)
-![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
-![vanilla JS](https://img.shields.io/badge/vanilla-JS-f7df1e)
-![single file](https://img.shields.io/badge/single--file-HTML-blue)
-![live](https://img.shields.io/badge/live-play%20now-ff5c8a)
-![surge](https://img.shields.io/badge/surge-mirror-8a5cf6)
+<p><em>A typing game that grows a garden.</em><br>
+Type the sentence — vines, leaves and flowers bloom around your words.<br>
+Hit <kbd>space</kbd>, the screen clears, and the next level begins. Forever.</p>
 
-**▶ Play it live: [avdh512.github.io/tulip-typer](https://avdh512.github.io/tulip-typer/)** · **Mirror: [tulip-typer.surge.sh](https://tulip-typer.surge.sh)**
+<a href="https://avdh512.github.io/tulip-typer/">
+  <img src="https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-GitHub%20Pages-ff5c8a?style=for-the-badge&logo=github&logoColor=white" height="38" alt="Play now">
+</a>
+<a href="https://tulip-typer.surge.sh">
+  <img src="https://img.shields.io/badge/MIRROR-Surge-8a5cf6?style=for-the-badge&logo=lightning&logoColor=white" height="38" alt="Surge mirror">
+</a>
 
-> **Inspired by [Type Garden](https://type-garden.vercel.app/) by Akshat Agarwal** —
-> a beautiful interactive garden you type into life. Go play the original and show it some love. 🌱
->
-> Tulip Typer is an independent reimagining: a typing *game* with levels, its own
-> art (tulips, daisies, bells, bugs), palettes, flow controls and stats.
+<br><br>
 
-## 🎬 Watch it grow
+<img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=700&size=20&pause=900&color=FF5C8A&center=true&vCenter=true&width=560&lines=type+%C2%B7+grow+%C2%B7+bloom;infinite+levels;space+clears+the+screen;caterpillars+hatch+into+butterflies" alt="typing animation">
 
-![Tulip Typer gameplay](assets/demo.gif)
+<br>
+
+<img src="assets/demo.gif" width="620" alt="Gameplay demo">
+
+<br><br>
+
+![License](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge)
+![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen?style=for-the-badge)
+![Single file](https://img.shields.io/badge/single_file-HTML-orange?style=for-the-badge)
+![Vanilla JS](https://img.shields.io/badge/vanilla-JS-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
+![Stars](https://img.shields.io/github/stars/Avdh512/tulip-typer?style=for-the-badge&color=ff5c8a)
+![Last commit](https://img.shields.io/github/last-commit/Avdh512/tulip-typer?style=for-the-badge)
+
+</div>
 
 ---
 
-## ✨ Features
+> **Inspired by [Type Garden](https://type-garden.vercel.app/) by Akshat Agarwal** — a beautiful
+> interactive garden you type into life. Go play the original and show it some love. 🌱
+>
+> Tulip Typer is an independent reimagining: a typing **game** with levels, its own art
+> (tulips, daisies, bells, bugs), palettes, flow controls and stats.
 
-- **Infinite levels** — every sentence is longer than the last; the garden never ends
-- **Living garden** — stems grow out of the letters you type, leaves unfold, and
-  flowers bloom with a springy overshoot
-- **Flower variety** — tulips (with buds), daisies, and hanging bells; each run
-  picks **two species** so the garden stays clean
-- **Subtle greens** — leaves use three shades derived from the active palette
-- **Bug visitors** — ladybug, bee, snail, dragonfly, firefly, and a caterpillar
-  that spins a cocoon and hatches into a butterfly 🦋
-- **Flow controls** — the whole garden can breathe, stay still, gust, or dance
-- **12 palettes** — switch themes from the vertical rail; the 4th (Sunlit) is the default
-- **Typing stats** — live WPM, accuracy and typos; consistency and personal best
-  (saved locally) on the results screen
-- **Export** — download your garden as PNG (stamped with your stats) or SVG
-- **Zero dependencies** — one HTML file, no build step, no framework
+---
 
-## 🎮 How to play
+## ✨ Highlights
 
-1. Open `index.html` in any modern browser
-2. Type the sentence shown at the top of the screen
-3. Watch the garden grow as you type
-4. Finish the sentence → hit `space` to start the next level with a fresh screen
-5. Keep going as long as you like
+| | | |
+|:--:|:--:|:--:|
+| 🌷 **Three flower species**<br><sub>tulips, daisies, bells — two per run</sub> | ∞ **Infinite levels**<br><sub>sentences grow every level</sub> | 🐛 **A whole bug squad**<br><sub>ladybug · bee · snail · dragonfly · firefly · caterpillar</sub> |
+| 🦋 **Metamorphosis**<br><sub>caterpillars spin cocoons and hatch into butterflies</sub> | 💡 **Flow controls**<br><sub>breathe · still · gust · dance</sub> | 🎨 **12 palettes**<br><sub>vertical rail · Sunlit is the default</sub> |
+| 📊 **Monkeytype-style stats**<br><sub>WPM · accuracy · consistency · personal best</sub> | 🖼 **Export your garden**<br><sub>PNG (stats stamped) or SVG</sub> | ⚡ **Zero dependencies**<br><sub>one HTML file, no build step</sub> |
 
-### Controls
+## 🎮 Controls
 
 | Key | Action |
-| --- | --- |
-| any letter | type · grows the garden |
-| `space` | type a space — or start the next level when the sentence is done |
-| `tab` | restart the current level |
-| `esc` | skip to a new sentence |
-| click | send a bug to visit the garden |
+|:---:|---|
+| <kbd>*</kbd> | type the sentence — every letter grows the garden |
+| <kbd>space</kbd> | space inside the sentence · **next level** when it's done (screen clears) |
+| <kbd>Tab</kbd> | restart the level |
+| <kbd>Esc</kbd> | skip to a new sentence |
+| <kbd>Click</kbd> | send a bug to visit your flowers |
 
-## 🧠 How it works
+## 🌈 Palettes
 
-Each letter owns a small procedural garden, generated from a seeded RNG:
+| Palette | Swatches |
+|:---|:---|
+| **Sunlit** ✦ *default* | ![](https://img.shields.io/badge/-FFF8E7?style=flat-square) ![](https://img.shields.io/badge/-FF8C42?style=flat-square) ![](https://img.shields.io/badge/-2F9E44?style=flat-square) ![](https://img.shields.io/badge/-8C2F0D?style=flat-square) |
+| **Blossom** | ![](https://img.shields.io/badge/-160A12?style=flat-square) ![](https://img.shields.io/badge/-FF7EB6?style=flat-square) ![](https://img.shields.io/badge/-3FA34D?style=flat-square) ![](https://img.shields.io/badge/-FFE066?style=flat-square) |
+| **Midnight gold** | ![](https://img.shields.io/badge/-0B1322?style=flat-square) ![](https://img.shields.io/badge/-FFD23F?style=flat-square) ![](https://img.shields.io/badge/-4C9F70?style=flat-square) ![](https://img.shields.io/badge/-FF6B6B?style=flat-square) |
+| **Mint garden** | ![](https://img.shields.io/badge/-E8F5E9?style=flat-square) ![](https://img.shields.io/badge/-FF6F91?style=flat-square) ![](https://img.shields.io/badge/-2E7D32?style=flat-square) ![](https://img.shields.io/badge/-C2185B?style=flat-square) |
+| **Lilac field** | ![](https://img.shields.io/badge/-F3EFFA?style=flat-square) ![](https://img.shields.io/badge/-9D4EDD?style=flat-square) ![](https://img.shields.io/badge/-52B788?style=flat-square) ![](https://img.shields.io/badge/-FFD166?style=flat-square) |
+| **+ 7 more** | *Citrus, Orchid, Moss, Tomato, Butter, Blush, Mono…* |
 
-- **Stems** are parametric vines with a gentle sine bend and a curled tip
-- **Weave layers** decide which stems pass in front of or behind the type
-- **Leaves** are two quadratic curves with a vein, placed along the stem
-- **Flowers** are canvas shapes (tulip petals, daisy petals, bell cups) animated
-  with spring easing
-- A subtle **"boil"** (frame-stepped jitter) gives everything a hand-drawn feel,
-  and letters lean toward your cursor
+## 🧠 Under the hood
 
-## 🛠 Tech
+- **Stems** — parametric vines with a sine bend and a curled tip
+- **Weave** — stems pass in front of and behind the type in alternating layers
+- **Leaves** — two quadratic curves + vein, in three subtle greens per palette
+- **Flowers** — canvas shapes with spring easing; buds open into full blooms
+- **Life** — the page keeps a "boil" (frame-stepped jitter) for a hand-drawn feel,
+  letters lean toward your cursor, and bugs wander between flowers
+- **Rendering** — pure Canvas 2D · `requestAnimationFrame` · zero libraries
 
-- **Canvas 2D** + **vanilla JavaScript** — no libraries, no bundler
-- **Fraunces** (Google Fonts) for the display type, **DM Mono** for the UI
-- `localStorage` for the personal best
-- PNG via `canvas.toBlob`, SVG via a small path serializer
-
-## 🚀 Run locally
+## 🚀 Quick start
 
 ```bash
-# clone
 git clone https://github.com/Avdh512/tulip-typer.git
 cd tulip-typer
-
-# just open it
 start index.html        # Windows
 # or serve it
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+> No build step, no `npm install` — the whole game is one `index.html`.
 
 ## 🌍 Deploy
 
-Live at **[avdh512.github.io/tulip-typer](https://avdh512.github.io/tulip-typer/)** — served from `main` with GitHub Pages.
-Surge mirror: **[tulip-typer.surge.sh](https://tulip-typer.surge.sh)**.
-
-Any other static host works too, since it is a single file:
+Live at **[avdh512.github.io/tulip-typer](https://avdh512.github.io/tulip-typer/)** (GitHub Pages) ·
+mirrored at **[tulip-typer.surge.sh](https://tulip-typer.surge.sh)** (Surge).
 
 ```bash
-# Surge
 npx surge . tulip-typer.surge.sh
-
-# GitHub Pages
-# Settings → Pages → Deploy from branch → main / (root)
 ```
-
-## 🎨 Palette
-
-| Palette | Mood |
-| --- | --- |
-| Sunlit *(default)* | warm cream, tangerine blooms |
-| Blossom | dark plum, pink tulips |
-| Midnight gold | deep navy, golden flowers |
-| Mint garden | pale green, pink daisies |
-| Lilac field | lavender, violet blooms |
-| …and 7 more | try them all |
-
-## 📄 License
-
-[MIT](LICENSE) © 2026 Avdh512
 
 ## 🔒 Security
 
-No secrets, tokens or credentials are stored in this repository — the game is a
-static HTML file with zero dependencies. If you spot a vulnerability, please see
-[SECURITY.md](SECURITY.md).
+No secrets, tokens or personal data live in this repository — it's a static file with
+zero dependencies. Vulnerabilities can be reported privately via
+[GitHub Security Advisories](https://github.com/Avdh512/tulip-typer/security/advisories/new);
+see [SECURITY.md](SECURITY.md).
 
 ## 🙏 Credits
 
-- Inspired by [Type Garden](https://type-garden.vercel.app/) by **Akshat Agarwal** —
-  an interactive garden you type into life
-- Display typeface: [Fraunces](https://fonts.google.com/specimen/Fraunces)
-- Built with ❤️ and a lot of `requestAnimationFrame`
+<div align="center">
+
+**Original inspiration** — [Type Garden](https://type-garden.vercel.app/) by **Akshat Agarwal**
+<br><sub>the garden you type into life · go give it a star ⭐</sub>
+
+<br>
+
+**Built with**
+
+<a href="https://opencode.ai"><img src="https://img.shields.io/badge/OpenCode-AI_coding_agent-111111?style=for-the-badge&logo=terminal&logoColor=white" alt="OpenCode"></a>
+<a href="https://deepseek.com"><img src="https://img.shields.io/badge/DeepSeek_V4.1_Flash_1017-high-4D6BFE?style=for-the-badge&logo=openai&logoColor=white" alt="DeepSeek V4.1 Flash 1017"></a>
+
+<br><br>
+
+**Type** — [Fraunces](https://fonts.google.com/specimen/Fraunces) · **UI** — DM Mono
+<br><sub>MIT licensed — fork it, remix it, plant your own 🌱</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5C8A,100:8A5CF6&height=90&section=footer" width="100%" alt="footer">
+
+<sub>⭐ If this made you smile, star the repo — it grows faster that way.</sub>
+
+</div>
