@@ -10,6 +10,9 @@ next level. There is no final level.
 ![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![vanilla JS](https://img.shields.io/badge/vanilla-JS-f7df1e)
 ![single file](https://img.shields.io/badge/single--file-HTML-blue)
+![live](https://img.shields.io/badge/live-play%20now-ff5c8a)
+
+**▶ Play it live: [avdh512.github.io/tulip-typer](https://avdh512.github.io/tulip-typer/)**
 
 ---
 
@@ -84,7 +87,9 @@ Then visit `http://localhost:8000`.
 
 ## 🌍 Deploy
 
-Any static host works — it is a single file.
+Live at **[avdh512.github.io/tulip-typer](https://avdh512.github.io/tulip-typer/)** — served from `main` with GitHub Pages.
+
+Any other static host works too, since it is a single file:
 
 ```bash
 # Surge
