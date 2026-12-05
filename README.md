@@ -1,7 +1,5 @@
 ﻿<div align="center">
 
-<img src="assets/hero.png" width="640" alt="Tulip Typer — a garden of flowers grown from a sentence">
-
 <h1>🌷 Tulip Typer</h1>
 
 <p><em>A typing game that grows a garden.</em><br>

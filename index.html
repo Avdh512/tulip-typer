@@ -1091,43 +1091,33 @@ class Garden{
       this.strokeRange(B,vein,0,1,this.cc.line,lw);
       return;
     }
-    // three petals: two sides unfold first, the centre cup rises last
+    // three petals: darker sides wrapped around a bright, outlined centre
     const openK=this.eo(a/900);
     const cup=this.spr((a-120)/900,7,14);
     if(cup<=0.001)return;
     const base=this.petalPts(e.ph1,e.ph2);
-    const side=(sd)=>{
-      const s=(0.35+0.65*openK);
-      const fold=(1-openK)*sd*0.9; // folded inward while opening
-      const cr2=Math.cos(rot+sd*0.38+fold),sr2=Math.sin(rot+sd*0.38+fold);
-      return base.map(q=>{
-        const x=q[0]*0.94,y=q[1]*0.94;
+    const darkC=this.mixHex(this.cc.red,'#000000',0.2);
+    const lightC=this.mixHex(this.cc.red,'#FFFFFF',0.2);
+    for(const sd of[-1,1]){
+      const s=0.42+0.58*openK;
+      const spill=sd*0.5*(1.02-openK*0.4);
+      const cr2=Math.cos(rot+spill),sr2=Math.sin(rot+spill);
+      const pts=base.map(q=>{
+        const x=q[0]*0.92,y=q[1]*0.97;
         return[cx+(x*cr2-y*sr2)*R*s,cy+(x*sr2+y*cr2)*R*s];
       });
-    };
-    B.fill(side(-1),this.cc.red);
-    B.fill(side(1),this.cc.red);
-    B.fill(base.map(q=>T(q[0],q[1]*cup)),this.cc.red);
-    // light lines (like little LEDs) along the petals
-    const vein=(pts,fr)=>this.strokeRange(B,pts,0,fr,this.cc.line,lw);
+      B.fill(pts,darkC);
+      B.stroke(pts.concat([pts[0]]),this.mixHex(darkC,'#000000',0.25),Math.max(0.6,R*0.018));
+    }
+    // centre petal: taller and a touch narrower, with a light edge
+    const centre=base.map(q=>T(q[0]*0.8,q[1]*1.02*cup));
+    B.fill(centre,this.cc.red);
+    B.stroke(centre.concat([centre[0]]),lightC,Math.max(0.7,R*0.025));
+    // one soft vein down the middle
     const s2=this.eo(a/1000);
-    // centre petal: two long curves
-    for(const sd of[-1,1]){
-      const v=[];
-      for(let k=0;k<=10;k++){const u=k/10;
-        v.push(T(sd*0.2*(0.4+0.6*u)+sd*0.12*Math.sin(u*3+e.ph2),0.5-u*0.85*cup));
-      }
-      vein(v,s2);
-    }
-    // side petals: short edge arcs
-    for(const sd of[-1,1]){
-      const v=[];
-      for(let k=0;k<=8;k++){const u=k/8;
-        const th=Math.PI*(1.05+0.5*u),rr=0.52*openK;
-        v.push(T(sd*(0.15+Math.cos(th)*rr*0.9),-0.05+Math.sin(th)*rr));
-      }
-      vein(v,s2*openK);
-    }
+    const vein=[];
+    for(let k=0;k<=8;k++){const u=k/8;vein.push(T(0.05*Math.sin(u*3+e.ph1),(0.42-u*0.8)*cup));}
+    this.strokeRange(B,vein,0,s2,lightC,Math.max(0.6,R*0.02));
   }
 
   /* ---------- export ---------- */
